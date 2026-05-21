@@ -1,0 +1,54 @@
+   ▲ Next.js 15.3.2
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.66:3000
+
+ ✓ Starting...
+ ✓ Ready in 1787ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6s (778 modules)
+ GET / 200 in 6677ms
+ GET / 200 in 58ms
+ GET / 200 in 93ms
+ GET / 200 in 81ms
+ GET / 200 in 597ms
+ GET / 200 in 575ms
+ ✓ Compiled in 3.4s (738 modules)
+ GET / 200 in 312ms
+ GET / 200 in 346ms
+ GET / 200 in 352ms
+ GET / 200 in 143ms
+ ✓ Compiled in 736ms (738 modules)
+ GET / 200 in 464ms
+ GET / 200 in 313ms
+ ✓ Compiled in 2.3s (778 modules)
+ GET / 200 in 470ms
+ GET / 200 in 494ms
+ GET / 200 in 304ms
+ GET / 200 in 180ms
+ ✓ Compiled in 2.6s (778 modules)
+ GET / 200 in 242ms
+ GET / 200 in 378ms
+ GET / 200 in 73ms
+ GET / 200 in 103ms
+ GET / 200 in 189ms
+ ✓ Compiled in 1554ms (778 modules)
+ GET / 200 in 556ms
+ GET / 200 in 580ms
+ GET / 200 in 179ms
+ GET / 200 in 181ms
+ GET / 200 in 68ms
+ GET / 200 in 139ms
+ ✓ Compiled in 952ms (778 modules)
+ GET / 200 in 232ms
+ GET / 200 in 243ms
+ GET / 200 in 205ms
+ GET / 200 in 136ms
+ GET / 200 in 157ms
+ GET / 200 in 66ms
+ GET / 200 in 152ms
+ GET / 200 in 1131ms
+ GET / 200 in 106ms
+ ○ Compiling /thank-you ...
+ ✓ Compiled /thank-you in 1595ms (769 modules)
+ GET /thank-you 200 in 2012ms
+ GET / 200 in 63ms
